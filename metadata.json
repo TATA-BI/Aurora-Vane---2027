@@ -1,0 +1,6 @@
+{
+  "name": "Aurora Vane 2027",
+  "description": "Интерактивная 3D-планета в большом масштабе с вращающимися кольцами под углом 45 градусов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
